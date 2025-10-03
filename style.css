@@ -1,0 +1,110 @@
+/* Body and gradient background */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb); /* blue-pink gradient */
+}
+
+/* Main heading */
+h1 {
+    color: #ff66cc;
+    font-size: 3em;
+    margin: 50px 0;
+}
+
+/* Buttons */
+button {
+    font-size: 1.5em;
+    padding: 15px 30px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: #ff99cc;
+    color: white;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* Pictures */
+#pictures img {
+    width: 200px;
+    height: auto;
+    margin: 20px;
+    border-radius: 20px;
+    border: 3px solid #ff99cc;
+    transition: transform 0.3s;
+}
+
+#pictures img:hover {
+    transform: scale(1.1);
+}
+
+/* Game Section */
+#game {
+    margin-top: 40px;
+}
+
+/* Floating hearts animation */
+.heart {
+    position: fixed;
+    bottom: 0;
+    color: #ff66cc;
+    pointer-events: none;
+    animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+/* Us & Affinity Sections */
+#us-section, #affinity-section {
+    margin: 50px 0;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    display: inline-block;
+    animation: fadeIn 2s ease forwards;
+}
+
+#us-section img, #affinity-section img {
+    width: 250px;
+    height: auto;
+    border-radius: 20px;
+    border: 3px solid #ff99cc;
+    margin-top: 15px;
+    transition: transform 0.3s;
+}
+
+#us-section img:hover, #affinity-section img:hover {
+    transform: scale(1.05) rotate(-2deg);
+}
+
+.cute-msg {
+    font-size: 1.5em;
+    color: #ff66cc;
+    margin-top: 10px;
+    animation: bounce 2s infinite;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes bounce {
+    0%, 100% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+}
